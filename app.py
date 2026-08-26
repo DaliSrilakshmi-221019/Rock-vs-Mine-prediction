@@ -3,7 +3,7 @@ import numpy as np
 import pickle
 
 # Load trained model
-with open("Rock_Mine_model.pkl", "rb") as file:
+with open("Rock_Mine_model(2).pkl", "rb") as file:
     model = pickle.load(file)
 
 # Page configuration
