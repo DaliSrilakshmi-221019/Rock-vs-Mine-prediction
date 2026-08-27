@@ -1,10 +1,12 @@
 import streamlit as st
 import numpy as np
 import pickle
+import os
+model_path=os.path.join(os.path.dirname(__file__),"Rock_Mine_model(2).pkl")
 
 # Load trained model
-with open("Rock_Mine_model(2).pkl", "rb") as file:
-    model = pickle.load(file)
+with open("model_path", "rb") as file:
+    loaded_model= pickle.load(file)
 
 # Page configuration
 st.set_page_config(
