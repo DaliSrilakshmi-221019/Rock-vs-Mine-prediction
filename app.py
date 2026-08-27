@@ -5,7 +5,7 @@ import os
 model_path=os.path.join(os.path.dirname(__file__),"Rock_Mine_model(2).pkl")
 
 # Load trained model
-with open("model_path", "rb") as file:
+with open(model_path, "rb") as file:
     loaded_model= pickle.load(file)
 
 # Page configuration
